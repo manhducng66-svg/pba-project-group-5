@@ -1,0 +1,4 @@
+Benchmark,"Benchmark return, Nov 23 (%)","Usual slope, invested","Usual slope, others",Gap in returns,Expected from the benchmark,Gap in abnormal returns
+RSP,+2.6,1.72,1.49,+11.4,+1.0,+10.4
+SOX ex-NVIDIA,+12.2,1.28,0.78,+11.4,+6.3,+5.1
+XSD,+12.1,1.28,0.81,+11.4,+6.0,+5.4

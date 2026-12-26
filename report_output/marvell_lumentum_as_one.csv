@@ -1,0 +1,9 @@
+Period,Measure,Benchmark,"Gap, separate","Permutation p, separate","Gap, as one","Placebo gaps as large, as one","Permutation p, as one"
+Return (Nov 23),Full period,RSP,+10.4,0.018 (1 of 56),+10.0,1 of 250,0.048 (1 of 21)
+Return (Nov 23),Full period,SOX ex-NVIDIA,+5.1,0.107 (6 of 56),+4.8,17 of 250,0.238 (5 of 21)
+Resignation (Nov 12),Full period,RSP,-5.9,0.054 (3 of 56),-5.6,12 of 250,0.190 (4 of 21)
+Resignation (Nov 12),Full period,SOX ex-NVIDIA,-5.9,0.054 (3 of 56),-5.7,7 of 250,0.190 (4 of 21)
+Departure (Nov 9-12),Full period,RSP,-4.7,0.464 (26 of 56),-5.8,77 of 247,0.476 (10 of 21)
+Departure (Nov 9-12),Full period,SOX ex-NVIDIA,-11.0,0.089 (5 of 56),-12.1,11 of 247,0.238 (5 of 21)
+Return (Nov 23),At the open,RSP,+8.5,0.018 (1 of 56),+7.5,2 of 250,0.048 (1 of 21)
+Resignation (Nov 12),At the open,RSP,-7.0,0.036 (2 of 56),-6.4,4 of 250,0.095 (2 of 21)

@@ -1,0 +1,9 @@
+Period,Benchmark,Invested suppliers,"Investment gap, competitors","Investment gap, suppliers",Difference (interaction),95% CI,Placebo as large
+Return (Nov 23),RSP,"Coherent, Corning",+10.4,-1.1,+11.5,+7.1 to +15.8,0 of 250
+Return (Nov 23),SOX ex-NVIDIA,"Coherent, Corning",+5.1,-3.0,+8.0,+0.6 to +15.4,4 of 250
+Resignation (Nov 12),RSP,"Coherent, Corning",-5.9,+1.7,-7.5,-13.2 to -1.8,4 of 250
+Resignation (Nov 12),SOX ex-NVIDIA,"Coherent, Corning",-5.9,+1.7,-7.6,-13.6 to -1.6,5 of 250
+Departure (Nov 9-12),RSP,"Coherent, Corning",-4.7,+4.9,-9.6,-27.0 to +7.8,38 of 247
+Departure (Nov 9-12),SOX ex-NVIDIA,"Coherent, Corning",-11.0,+2.7,-13.7,-29.0 to +1.5,7 of 247
+Return (Nov 23),RSP,Coherent only,+10.4,-0.6,+11.0,+5.6 to +16.5,1 of 250
+Resignation (Nov 12),RSP,Coherent only,-5.9,+1.4,-7.2,-14.4 to -0.0,12 of 250

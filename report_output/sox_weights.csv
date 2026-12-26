@@ -1,0 +1,7 @@
+Date,Cap set with prices from,Published weight (%),Weight from the rule (%),Source
+2025-07-31,2025-05-30,13.40,13.40,[Nasdaq](https://www.nasdaq.com/articles/semiconductors-focus-trends-shaping-next-wave-innovation)
+2025-12-31,2025-11-28,12.50,12.54,[Nasdaq](https://www.nasdaq.com/articles/ai-tailwinds-and-memory-shortages-navigating-new-semiconductor-cycle)
+2026-05-01,2026-02-27,10.23,10.27,[Nasdaq weight file](https://www.nasdaq.com/SOX)
+2026-06-30,2026-05-29,10.34,10.25,"[Disruption Banking, from the Nasdaq weight file](https://www.disruptionbanking.com/2026/08/31/what-is-the-philadelphia-semiconductor-index-and-who-still-moves-it/)"
+2026-09-30,2026-08-31,11.35,11.35,"[Pacific Tape, from the Nasdaq fact sheet](https://pacifictape.com/explainers/philadelphia-semiconductor-index-sox/)"
+2026-11-02,2026-08-31,12.28,12.28,[Nasdaq weight file](https://www.nasdaq.com/docs/global-indexes/SOX)
