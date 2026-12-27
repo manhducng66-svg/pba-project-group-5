@@ -1,0 +1,5 @@
+﻿"Benchmark","Period","Difference","Ordinary periods as large"
+"RSP","Nov 9 to Dec 1","0.37","17 of 235"
+"RSP","Without Nov 23","0.12","93 of 236"
+"SOX without NVIDIA","Nov 9 to Dec 1","0.78","27 of 235"
+"SOX without NVIDIA","Without Nov 23","0.22","142 of 236"
