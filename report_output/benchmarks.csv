@@ -1,6 +1,0 @@
-Benchmark,"Gap, Nov 23 (primary)","Gap, Nov 12 (secondary)","Gap, Nov 9-12 (exploratory)"
-RSP,+10.4 (1 of 250),-5.9 (11 of 250),-4.7 (100 of 247)
-S&P 500,+7.6 (4 of 250),-5.8 (11 of 250),-6.2 (65 of 247)
-SOX,+3.9 (34 of 250),-5.7 (8 of 250),-9.8 (25 of 247)
-SOX ex-NVIDIA,+5.1 (15 of 250),-5.9 (7 of 250),-11.0 (17 of 247)
-XSD,+5.4 (12 of 250),-5.5 (12 of 250),-8.4 (39 of 247)

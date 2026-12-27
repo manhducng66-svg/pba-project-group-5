@@ -1,7 +1,0 @@
-Benchmark,Group average,Ordinary days,Nov 9 to Dec 1,"Nov 9 to Dec 1, without Nov 23"
-RSP,Invested competitors,0.45,0.76,0.74
-RSP,Suppliers (no investment),0.56,0.75,0.77
-RSP,Other competitors,0.53,0.39,0.62
-SOX ex-NVIDIA,Invested competitors,-0.05,0.43,0.27
-SOX ex-NVIDIA,Suppliers (no investment),0.19,0.62,0.51
-SOX ex-NVIDIA,Other competitors,0.16,-0.35,0.05
